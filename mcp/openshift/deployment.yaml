@@ -18,11 +18,11 @@ spec:
       serviceAccountName: ocp-mcp
       containers:
       - name: ocp-mcp-server
-        image: quay.io/hveeradh/ocp-mcp-server:latest
+        image: quay.io/jonkey/ocp-mcp-server:1-1-arm64
         ports:
           - name: http
             containerPort: 8000
             protocol: TCP
         command: ["./kubernetes-mcp-server"]
-        args: ["--sse-port", "8000"]
+        args: ["--port", "8000"]
         resources: {}

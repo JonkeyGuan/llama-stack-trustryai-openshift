@@ -15,7 +15,7 @@ spec:
       serviceAccountName: proxy
       containers:
       - name: oauth-proxy
-        image: registry.redhat.io/openshift4/ose-oauth-proxy-rhel9@sha256:603f31cbe3035d001a57f371fea58acd597143893f6409ea5adb9ce447c04875
+        image: registry.redhat.io/openshift4/ose-oauth-proxy-rhel9
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 8443
@@ -31,7 +31,7 @@ spec:
         volumeMounts:
         - mountPath: /etc/tls/private
           name: proxy-tls
-      - image: quay.io/jonkey/streamlit_client:0.3
+      - image: quay.io/jonkey/streamlit_client:0.3-arm64
         imagePullPolicy: IfNotPresent
         name: streamlit-client
         ports:

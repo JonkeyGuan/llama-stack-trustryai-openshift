@@ -3,9 +3,9 @@ FROM registry.access.redhat.com/ubi9/ubi:latest as builder
 WORKDIR /app
 USER root
 RUN dnf install -y wget tar git make && \
-    wget https://go.dev/dl/go1.24.1.linux-amd64.tar.gz && \
-    tar -C /usr/local -xzf go1.24.1.linux-amd64.tar.gz && \
-    rm -f go1.24.1.linux-amd64.tar.gz
+    wget https://go.dev/dl/go1.24.1.linux-arm64.tar.gz && \
+    tar -C /usr/local -xzf go1.24.1.linux-arm64.tar.gz && \
+    rm -f go1.24.1.linux-arm64.tar.gz
 ENV PATH="/usr/local/go/bin:${PATH}"
 RUN git clone https://github.com/manusa/kubernetes-mcp-server.git && \
     cd kubernetes-mcp-server && \

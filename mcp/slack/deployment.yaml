@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: slack-mcp-server
-        image: quay.io/redhat-et/slack-mcp-server:latest
+        image: quay.io/jonkey/slack-mcp-server:1-arm64
         imagePullPolicy: Always
         command: ["/bin/sh", "-c"]
         args:

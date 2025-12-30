@@ -102,7 +102,7 @@ spec:
             - name: cache
               mountPath: /.cache
           terminationMessagePolicy: File
-          image: 'quay.io/jonkey/llama-stack-trustyai:1.2'
+          image: 'quay.io/jonkey/llama-stack-trustyai:1.2-2-arm64'
           command: ["python", "-m", "llama_stack.distribution.server.server", "--config", "/app-config/config.yaml"]
       restartPolicy: Always
       terminationGracePeriodSeconds: 30
